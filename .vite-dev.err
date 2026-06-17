@@ -1,0 +1,219 @@
+[2m8:59:36 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/Navbar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:00:34 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/pages/Solutions/index.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:02:10 pm[22m [33m[1m[vite][22m[39m [33m[2m(client)[22m[39m [2m[console.warn] [22mmotion() is deprecated. Use motion.create() instead.
+[2m9:03:18 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/SolutionsMegaMenu.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:03:58 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/components/SolutionsMegaMenu.tsx (resolved id: C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/SolutionsMegaMenu.tsx) in C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx. Does the file exist?
+[2m9:05:02 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m [2m[console.error] [22m[vite] Failed to reload /src/components/Navbar.tsx. This could be due to syntax errors or importing non-existent modules. (see errors above)
+[2m9:05:33 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:33 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:33 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:33 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24646:26)
+[2m9:05:33 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:33 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24646:26)
+[2m9:05:46 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to load url /src/pages/Solutions/index.tsx (resolved id: C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/pages/Solutions/index.tsx) in C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/App.tsx. Does the file exist?
+[2m9:05:47 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24440:20)
+[2m9:05:47 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:47 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:47 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:05:47 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24646:26)
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24646:26)
+      at async viteTransformMiddleware (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24440:20)
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31m[2m(client)[22m[39m Pre-transform error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+[2m9:06:39 pm[22m [31m[1m[vite][22m[39m [31mInternal server error: Failed to resolve import "./SolutionsMegaMenu" from "src/components/Navbar.tsx". Does the file exist?[39m
+  Plugin: [35mvite:import-analysis[39m
+  File: [36mC:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx[39m:6:34
+[33m  4  |  import { ResourcesMegaMenu } from "./ResourcesMegaMenu";
+  5  |  import { PlatformMegaMenu } from "./PlatformMegaMenu";
+  6  |  import { SolutionsMegaMenu } from "./SolutionsMegaMenu";
+     |                                     ^
+  7  |  var _jsxFileName = "C:/Users/DEBRAJ/OneDrive/Desktop/mercury/src/components/Navbar.tsx";
+  8  |  import { jsxDEV as _jsxDEV } from "react/jsx-dev-runtime";[39m
+      at TransformPluginContext._formatLog (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30602:39)
+      at TransformPluginContext.error (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30599:14)
+      at normalizeUrl (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27842:18)
+      at async file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27905:30
+      at async Promise.all (index 5)
+      at async TransformPluginContext.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:27873:4)
+      at async EnvironmentPluginContainer.transform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:30387:14)
+      at async loadAndTransform (file:///C:/Users/DEBRAJ/OneDrive/Desktop/mercury/node_modules/vite/dist/node/chunks/node.js:24646:26)

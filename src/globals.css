@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&family=Inter:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-ivory: #ffffff;
+    --color-slate-950: #020617;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    @apply text-slate-950;
+  }
+
+  body {
+    @apply font-inter bg-ivory text-slate-950;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display tracking-tight text-slate-950;
+  }
+
+  p {
+    @apply text-slate-600 leading-relaxed;
+  }
+}
+
+@layer components {
+  .container-premium {
+    @apply max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-20;
+  }
+
+  .btn-primary {
+    @apply relative overflow-hidden px-8 py-4 bg-primary-600 text-white font-bold rounded-xl transition-all duration-500 hover:shadow-luxury-hover hover:-translate-y-0.5 active:translate-y-0 text-sm tracking-tight;
+  }
+
+  .btn-secondary {
+    @apply px-8 py-4 bg-white text-slate-950 font-bold rounded-xl border border-neutral-200 transition-all duration-500 hover:bg-neutral-50 hover:border-neutral-300 text-sm tracking-tight;
+  }
+
+  .liquid-bg {
+    background: linear-gradient(-45deg, #ffffff, #f5f3ff, #eef2ff, #ffffff);
+    background-size: 400% 400%;
+    @apply animate-liquid-mesh;
+  }
+
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-xl border border-white/40 shadow-luxury;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  @apply w-1.5;
+}
+::-webkit-scrollbar-track {
+  @apply bg-ivory;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-neutral-200 rounded-full hover:bg-neutral-300 transition-colors;
+}
+
+::selection {
+  @apply bg-primary-600 text-white;
+}
