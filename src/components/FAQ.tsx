@@ -3,20 +3,20 @@ import { motion, AnimatePresence } from 'framer-motion';
 
 const faqs = [
   {
-    question: 'How is Mercury different from a bank?',
-    answer: 'Mercury is a financial technology company, not a bank. Banking services are provided by Choice Financial Group and Evolve Bank & Trust®; Members FDIC. We provide the software, infrastructure, and experience that makes banking actually useful for founders.',
+    question: 'How is fyno.dev different from a bank?',
+    answer: 'fyno.dev is a financial technology company, not a bank. Banking services are provided by Choice Financial Group and Evolve Bank & Trust®; Members FDIC. We provide the software, infrastructure, and experience that makes banking actually useful for founders.',
   },
   {
-    question: 'Is my money safe with Mercury?',
+    question: 'Is my money safe with fyno.dev?',
     answer: 'Yes. Your deposits are FDIC-insured through our partner banks up to $250,000 per depositor. Through our sweep networks, we can provide up to $5M in FDIC insurance for your business.',
   },
   {
-    question: 'How much does Mercury cost?',
-    answer: 'Mercury is free to open, has no monthly fees, and no minimum balance requirements. We make money through interchange fees when you use your Mercury cards and through interest on deposits.',
+    question: 'How much does fyno.dev cost?',
+    answer: 'fyno.dev is free to open, has no monthly fees, and no minimum balance requirements. We make money through interchange fees when you use your fyno.dev cards and through interest on deposits.',
   },
   {
-    question: 'Can I use Mercury for my international business?',
-    answer: 'Mercury is currently available for companies incorporated in the U.S. with a federal EIN. We support founders from all over the world, as long as their company is U.S.-based.',
+    question: 'Can I use fyno.dev for my international business?',
+    answer: 'fyno.dev is currently available for companies incorporated in the U.S. with a federal EIN. We support founders from all over the world, as long as their company is U.S.-based.',
   },
 ];
 

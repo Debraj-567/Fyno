@@ -38,7 +38,7 @@ const HomePage = ({ onCardExpand, expandingCard }: any) => (
       layout="textLeft"
       badge="Visibility"
       headline="See everything. Control everything."
-      description="Teams lose visibility when money moves fast. Multiple accounts, multiple vendors, scattered insights. Mercury gives you one place. One source of truth."
+      description="Teams lose visibility when money moves fast. Multiple accounts, multiple vendors, scattered insights. fyno.dev gives you one place. One source of truth."
       benefit="Operational intelligence at a glance."
       visualization={<DashboardVisualization />}
     />
@@ -46,7 +46,7 @@ const HomePage = ({ onCardExpand, expandingCard }: any) => (
       layout="textRight"
       badge="Automation"
       headline="Automate without losing control."
-      description="Automation means blind trust. Set it and forget it? Not when cash is on the line. Mercury automates with guardrails. AI-powered workflows that you approve, control, and monitor in real-time."
+      description="Automation means blind trust. Set it and forget it? Not when cash is on the line. fyno.dev automates with guardrails. AI-powered workflows that you approve, control, and monitor in real-time."
       benefit="Work smarter, not harder. Keep control."
       visualization={<WorkflowVisualization />}
     />
@@ -55,7 +55,7 @@ const HomePage = ({ onCardExpand, expandingCard }: any) => (
       layout="textLeft"
       badge="Intelligence"
       headline="Cash flow forecasting with AI precision."
-      description="Cash flow surprises cost money. Missed opportunities. Budget overruns. Timing mismatches. Mercury uses AI to forecast your cash position."
+      description="Cash flow surprises cost money. Missed opportunities. Budget overruns. Timing mismatches. fyno.dev uses AI to forecast your cash position."
       benefit="Never be caught off-guard. Forecast with confidence."
       visualization={<ForecastVisualization />}
     />

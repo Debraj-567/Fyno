@@ -30,7 +30,7 @@ export const ValueStatement: React.FC = () => {
                 Designed for the <span className="text-slate-700">modern</span> founder.
               </h2>
               <p className="text-body-lg text-slate-600 max-w-xl">
-                Mercury is the financial infrastructure that powers high-growth companies. We've replaced traditional banking with operational intelligence, giving you the tools to manage your entire financial stack in one place.
+                fyno.dev is the financial infrastructure that powers high-growth companies. We've replaced traditional banking with operational intelligence, giving you the tools to manage your entire financial stack in one place.
               </p>
             </div>
 
@@ -103,7 +103,7 @@ export const ValueStatement: React.FC = () => {
                    <div className="absolute inset-0 pointer-events-none bg-gradient-to-br from-slate-50 to-neutral-50 opacity-0 group-hover:opacity-100 transition-opacity" />
                    <div className="relative z-10 text-center space-y-2">
                       <div className="w-16 h-16 bg-slate-950 rounded-2xl flex items-center justify-center mx-auto mb-4 group-hover:scale-110 transition-transform">
-                         <span className="text-white font-black text-2xl">M</span>
+                         <span className="text-white font-black text-2xl">F</span>
                       </div>
                       <p className="text-[10px] font-bold uppercase tracking-[0.3em] text-slate-400">Core Engine</p>
                    </div>

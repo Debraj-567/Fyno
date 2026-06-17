@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 
 const plans = [
   {
-    name: 'Mercury',
+    name: 'fyno.dev',
     price: '$0',
     description: 'The standard for startups. Everything you need to get off the ground.',
     features: ['Checking & Savings', 'Corporate Cards', 'Global Payments', 'API Access'],
@@ -11,7 +11,7 @@ const plans = [
     popular: false
   },
   {
-    name: 'Mercury Plus',
+    name: 'fyno.dev Plus',
     price: '$250',
     description: 'For growing teams that need more control and higher yield.',
     features: ['Priority Support', 'Custom Approvals', 'Advanced Treasury', 'Enhanced Yield'],

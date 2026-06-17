@@ -114,7 +114,7 @@ export const Hero: React.FC<{ onCardExpand?: (id: string | null) => void; expand
               <div className="p-10 h-full flex flex-col justify-between">
                 <div className="flex justify-between items-start">
                   <div className="w-12 h-12 rounded-xl bg-slate-950 flex items-center justify-center">
-                    <span className="text-white font-black text-2xl">M</span>
+                    <span className="text-white font-black text-2xl">F</span>
                   </div>
                   <div className="w-16 h-10 rounded-lg bg-slate-200" />
                 </div>
@@ -147,7 +147,7 @@ export const Hero: React.FC<{ onCardExpand?: (id: string | null) => void; expand
                      <div className="w-8 h-5 rounded-sm bg-yellow-600/40" />
                   </div>
                   <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center">
-                     <span className="text-white font-black text-sm">M</span>
+                     <span className="text-white font-black text-sm">F</span>
                   </div>
                 </div>
                 <div className="space-y-2">
@@ -178,7 +178,7 @@ export const Hero: React.FC<{ onCardExpand?: (id: string | null) => void; expand
                 <div className="flex justify-between items-start">
                   <div className="flex flex-col gap-1">
                     <div className="w-14 h-14 bg-white rounded-2xl flex items-center justify-center mb-3">
-                      <span className="text-slate-950 font-black text-2xl">M</span>
+                      <span className="text-slate-950 font-black text-2xl">F</span>
                     </div>
                     <span className="text-xs font-bold text-slate-500 uppercase tracking-[0.3em]">Commercial</span>
                   </div>
@@ -221,7 +221,7 @@ export const Hero: React.FC<{ onCardExpand?: (id: string | null) => void; expand
       >
         <div className="grid grid-cols-2 md:grid-cols-4 gap-8 py-12 border-t border-neutral-300/60">
           {[
-            { label: 'Startups choose Mercury', value: '1 in 3' },
+            { label: 'Startups choose fyno.dev', value: '1 in 3' },
             { label: 'FDIC Insurance', value: '$5M' },
             { label: 'Monthly Volume', value: '$20B+' },
             { label: 'App Store Rating', value: '4.9★' },

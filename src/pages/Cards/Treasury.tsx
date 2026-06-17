@@ -18,7 +18,7 @@ export const TreasuryPage: React.FC = () => {
                    <div className="w-12 h-7 rounded-md bg-yellow-600/40" />
                 </div>
                 <div className="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center">
-                   <span className="text-white font-black text-3xl">M</span>
+                   <span className="text-white font-black text-3xl">F</span>
                 </div>
               </div>
               <div className="space-y-6">

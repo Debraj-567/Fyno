@@ -67,9 +67,9 @@ export const Navbar: React.FC = () => {
           <div className="flex items-center space-x-12">
             <Link to="/" className="flex items-center gap-3 group">
               <div className="w-9 h-9 bg-primary-600 rounded-xl flex items-center justify-center group-hover:rotate-12 transition-transform duration-500">
-                <span className="text-white font-black text-xl tracking-tighter">M</span>
+                <span className="text-white font-black text-xl tracking-tighter">F</span>
               </div>
-              <span className="font-display font-bold text-xl text-slate-950 tracking-tight">Mercury</span>
+              <span className="font-display font-bold text-xl text-slate-950 tracking-tight">fyno.dev</span>
             </Link>
 
             <div className="hidden lg:flex items-center space-x-8">

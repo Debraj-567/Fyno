@@ -101,7 +101,7 @@ export const DashboardVisualization: React.FC = () => {
         <div className="flex justify-between items-center">
            <div className="flex items-center gap-4">
               <div className="w-10 h-10 rounded-xl bg-slate-950 flex items-center justify-center shadow-xl">
-                 <span className="text-white text-xs font-black">M</span>
+                 <span className="text-white text-xs font-black">F</span>
               </div>
               <div className="space-y-1">
                  <div className="h-3 w-24 bg-slate-950 rounded-full" />

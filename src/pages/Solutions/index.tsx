@@ -138,7 +138,7 @@ export const SolutionsPage: React.FC = () => {
                   >
                      <div className="w-2/3 h-2/3 border border-dashed border-primary-600/40 rounded-full flex items-center justify-center">
                         <div className="w-12 h-12 bg-slate-950 rounded-xl flex items-center justify-center shadow-luxury">
-                           <span className="text-white font-black">M</span>
+                           <span className="text-white font-black">F</span>
                         </div>
                      </div>
                   </motion.div>

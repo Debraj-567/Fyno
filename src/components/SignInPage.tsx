@@ -100,9 +100,9 @@ export const SignInPage: React.FC = () => {
             <motion.div variants={fadeUp}>
               <Link to="/" className="inline-flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-primary-600 text-sm font-black text-white">
-                  M
+                  F
                 </span>
-                <span className="font-display text-2xl font-bold text-slate-950">Mercury</span>
+                <span className="font-display text-2xl font-bold text-slate-950">fyno.dev</span>
               </Link>
             </motion.div>
 
@@ -177,7 +177,7 @@ export const SignInPage: React.FC = () => {
             <motion.div variants={fadeUp} className="rounded-[2rem] border border-lavender-100 bg-white/85 p-8 shadow-luxury backdrop-blur-2xl sm:p-10">
               <div className="mb-8 text-center">
                 <div className="mx-auto mb-5 flex h-12 w-12 items-center justify-center rounded-2xl bg-primary-600 text-sm font-black text-white">
-                  M
+                  F
                 </div>
                 <h2 className="font-display text-4xl font-black tracking-[-0.04em] text-slate-950">Welcome Back</h2>
                 <p className="mt-3 text-sm leading-relaxed text-slate-500">

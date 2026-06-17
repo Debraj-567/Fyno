@@ -12,7 +12,7 @@ interface Testimonial {
 
 const testimonials: Testimonial[] = [
   {
-    quote: "Everything can be done within the app in 1-2 minutes. Unlike most financial institutions, Mercury is built on software-first principles.",
+    quote: "Everything can be done within the app in 1-2 minutes. Unlike most financial institutions, fyno.dev is built on software-first principles.",
     author: "Karri Saarinen",
     role: "Founder",
     company: "Linear",
@@ -20,7 +20,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "Speed is a feature, especially in finance. Mercury gives us the velocity we need to scale our global infrastructure without the friction of legacy banking.",
+    quote: "Speed is a feature, especially in finance. fyno.dev gives us the velocity we need to scale our global infrastructure without the friction of legacy banking.",
     author: "Guillermo Rauch",
     role: "Founder",
     company: "Vercel",
@@ -28,7 +28,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "The intentionality behind Mercury's design reflects how we think about tools at Notion. It’s not just a bank; it’s a foundational layer for our company’s operations.",
+    quote: "The intentionality behind fyno.dev's design reflects how we think about tools at Notion. It’s not just a bank; it’s a foundational layer for our company’s operations.",
     author: "Ivan Zhao",
     role: "Founder",
     company: "Notion",
@@ -36,7 +36,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "Financial visibility is the difference between guessing and knowing. Mercury provides the real-time data that empowers our team to make decisive moves.",
+    quote: "Financial visibility is the difference between guessing and knowing. fyno.dev provides the real-time data that empowers our team to make decisive moves.",
     author: "Eric Glyman",
     role: "Founder",
     company: "Ramp",
@@ -44,7 +44,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "Collaborative growth requires a financial partner that understands the pace of software. Mercury is built for the way modern teams actually work together.",
+    quote: "Collaborative growth requires a financial partner that understands the pace of software. fyno.dev is built for the way modern teams actually work together.",
     author: "Dylan Field",
     role: "Founder",
     company: "Figma",
@@ -52,7 +52,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "Building internal leverage starts with automating the mundane. Mercury removes the manual overhead of capital management, letting us focus on building.",
+    quote: "Building internal leverage starts with automating the mundane. fyno.dev removes the manual overhead of capital management, letting us focus on building.",
     author: "David Hsu",
     role: "Founder",
     company: "Retool",
@@ -61,14 +61,14 @@ const testimonials: Testimonial[] = [
   },
   {
     quote: "The visibility we gained across accounts gave us confidence to move faster. It’s the first time our financial stack has felt as modern as our tech stack.",
-    author: "Mercury Customer",
+    author: "fyno.dev Customer",
     role: "Growth Stage Operator",
-    company: "Mercury",
+    company: "fyno.dev",
     badge: "Customer",
     avatar: "👤"
   },
   {
-    quote: "Capital management at scale requires precision and speed. Mercury’s platform provides the programmatic control that traditional banks simply cannot match.",
+    quote: "Capital management at scale requires precision and speed. fyno.dev’s platform provides the programmatic control that traditional banks simply cannot match.",
     author: "Alexandr Wang",
     role: "Founder",
     company: "Scale AI",
@@ -76,7 +76,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "Trust and stability are paramount when managing high-growth enterprises. Mercury delivers a premium experience that prioritizes both security and operational flow.",
+    quote: "Trust and stability are paramount when managing high-growth enterprises. fyno.dev delivers a premium experience that prioritizes both security and operational flow.",
     author: "Dario Amodei",
     role: "Founder",
     company: "Anthropic",
@@ -84,7 +84,7 @@ const testimonials: Testimonial[] = [
     avatar: "👤"
   },
   {
-    quote: "The future of the startup ecosystem depends on financial infrastructure that is as intelligent as the companies it supports. Mercury is defining that future.",
+    quote: "The future of the startup ecosystem depends on financial infrastructure that is as intelligent as the companies it supports. fyno.dev is defining that future.",
     author: "Sam Altman",
     role: "Partner",
     company: "OpenAI Startup Program",

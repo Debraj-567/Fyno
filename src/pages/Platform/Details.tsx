@@ -507,7 +507,7 @@ export const APIDetail = () => {
                       >
                          {activeTab === 'java' && (
                            <pre className="text-primary-600">
-                             {`curl https://api.mercury.com/v1/payments \\
+                             {`curl https://api.fyno.dev/v1/payments \\
   -H "Authorization: Bearer YOUR_KEY" \\
   -d amount=50000 \\
   -d currency=USD \\
@@ -516,8 +516,8 @@ export const APIDetail = () => {
                          )}
                          {activeTab === 'node' && (
                            <pre className="text-emerald-600">
-                             {`const mercury = require('mercury-sdk');
-mercury.payments.create({
+                             {`const fyno = require('fyno-sdk');
+fyno.payments.create({
   amount: 50000,
   currency: 'USD',
   to: 'acct_84h2'
@@ -526,8 +526,8 @@ mercury.payments.create({
                          )}
                          {activeTab === 'python' && (
                            <pre className="text-orange-600">
-                             {`import mercury
-mercury.payments.create(
+                             {`import fyno
+fyno.payments.create(
     amount=50000,
     currency="USD",
     to="acct_84h2"

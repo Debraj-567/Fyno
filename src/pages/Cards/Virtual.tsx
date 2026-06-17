@@ -15,7 +15,7 @@ export const VirtualPage: React.FC = () => {
             <div className="p-16 h-full flex flex-col justify-between">
               <div className="flex justify-between items-start">
                 <div className="w-16 h-16 rounded-2xl bg-slate-950 flex items-center justify-center">
-                  <span className="text-white font-black text-3xl">M</span>
+                  <span className="text-white font-black text-3xl">F</span>
                 </div>
                 <div className="w-20 h-12 rounded-lg bg-slate-200" />
               </div>

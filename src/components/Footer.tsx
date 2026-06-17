@@ -25,9 +25,9 @@ export const Footer: React.FC = () => {
             <div className="space-y-8">
               <div className="flex items-center space-x-3">
                 <div className="w-10 h-10 bg-primary-600 rounded-xl flex items-center justify-center shadow-luxury">
-                  <span className="text-white font-black text-xl">M</span>
+                  <span className="text-white font-black text-xl">F</span>
                 </div>
-                <span className="font-display font-bold text-3xl text-slate-950 tracking-tighter">Mercury</span>
+                <span className="font-display font-bold text-3xl text-slate-950 tracking-tighter">fyno.dev</span>
               </div>
               
               <p className="text-2xl max-w-sm font-medium text-slate-950 leading-[1.3]">
@@ -35,7 +35,7 @@ export const Footer: React.FC = () => {
               </p>
               
               <p className="text-body-sm max-w-sm font-medium opacity-60 leading-relaxed">
-                Mercury is a financial technology company, not a bank. Banking services provided by Choice Financial Group and Evolve Bank & Trust®; Members FDIC.
+                fyno.dev is a financial technology company, not a bank. Banking services provided by Choice Financial Group and Evolve Bank & Trust®; Members FDIC.
               </p>
             </div>
             
@@ -64,7 +64,7 @@ export const Footer: React.FC = () => {
 
         <div className="flex flex-col lg:flex-row justify-between items-center gap-12">
           <div className="flex items-center gap-8 text-[10px] font-black uppercase tracking-[0.3em] opacity-40">
-             <span>© 2026 Mercury Technologies</span>
+             <span>© 2026 fyno.dev Technologies</span>
              <span className="hidden md:block w-1.5 h-1.5 rounded-full bg-slate-950/20" />
              <span className="hidden md:block text-slate-950">San Francisco, CA</span>
           </div>

@@ -19,7 +19,7 @@ const CheckingVisual = () => (
         >
           <div className="flex items-center gap-3">
             <div className={`w-8 h-8 rounded-lg ${i === 1 ? 'bg-slate-900' : 'bg-slate-200'} flex items-center justify-center text-[10px] text-white`}>
-              {i === 1 ? 'M' : ''}
+              {i === 1 ? 'F' : ''}
             </div>
             <div className="space-y-1">
               <div className="h-2 w-20 bg-slate-200 rounded-full" />
@@ -46,7 +46,7 @@ const CardsVisual = () => (
     >
       <div className="absolute inset-0 bg-gradient-to-tr from-white/5 to-transparent pointer-events-none" />
       <div className="flex justify-between items-start">
-        <div className="w-8 h-8 rounded-md bg-white flex items-center justify-center text-slate-950 font-black text-[10px]">M</div>
+        <div className="w-8 h-8 rounded-md bg-white flex items-center justify-center text-slate-950 font-black text-[10px]">F</div>
         <div className="w-10 h-6 bg-slate-800/50 rounded-sm border border-white/5" />
       </div>
       <div className="space-y-2">
@@ -237,7 +237,7 @@ export const Features: React.FC = () => {
               The complete financial <span className="font-serif italic text-primary-600">Operating System.</span>
             </h2>
             <p className="text-lg sm:text-xl text-slate-600 max-w-2xl leading-relaxed">
-              Stop stitching together disconnected tools. Mercury integrates every aspect of your business finances into a single, cohesive, software-first platform.
+              Stop stitching together disconnected tools. fyno.dev integrates every aspect of your business finances into a single, cohesive, software-first platform.
             </p>
           </motion.div>
         </div>

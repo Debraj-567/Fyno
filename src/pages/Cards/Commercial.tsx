@@ -17,7 +17,7 @@ export const CommercialPage: React.FC = () => {
               <div className="flex justify-between items-start">
                 <div className="flex flex-col gap-1">
                   <div className="w-16 h-16 bg-white rounded-2xl flex items-center justify-center mb-4">
-                    <span className="text-slate-950 font-black text-2xl">M</span>
+                    <span className="text-slate-950 font-black text-2xl">F</span>
                   </div>
                   <span className="text-xs font-bold text-slate-500 uppercase tracking-[0.3em]">Commercial</span>
                 </div>

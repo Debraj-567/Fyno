@@ -163,7 +163,7 @@ export const ResourcesMegaMenu: React.FC<{ onClose: () => void }> = ({ onClose }
                 <span className="text-[9px] text-slate-400 font-bold tracking-tight">UPDATED 2H AGO</span>
               </div>
               <h4 className="text-[15px] font-bold text-slate-900 group-hover:text-primary-600 transition-colors leading-snug tracking-tight">
-                Why 1 in 3 VC-backed startups chose Mercury in 2025.
+                Why 1 in 3 VC-backed startups chose fyno.dev in 2025.
               </h4>
               <div className="flex items-center gap-2">
                 <div className="w-5 h-5 rounded-full bg-lavender-100 border border-white overflow-hidden shadow-sm">
@@ -178,7 +178,7 @@ export const ResourcesMegaMenu: React.FC<{ onClose: () => void }> = ({ onClose }
                <div className="relative z-10 space-y-4">
                   <Badge variant="info">Founder Story</Badge>
                   <p className="text-[11px] font-medium text-slate-600 leading-relaxed italic">
-                    "The operational velocity we gained after moving to Mercury was a competitive advantage."
+                    "The operational velocity we gained after moving to fyno.dev was a competitive advantage."
                   </p>
                   <div className="flex items-center gap-3">
                     <div className="w-8 h-8 rounded-full bg-primary-600 flex items-center justify-center border-2 border-white shadow-md">
